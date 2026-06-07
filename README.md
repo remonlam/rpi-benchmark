@@ -1,6 +1,7 @@
 # rpi-benchmark
 
-A tiny shell-based benchmark suite for Raspberry Pi storage performance.
+A shell-based benchmark suite for Raspberry Pi storage performance.
+This script is desiged to be run on a Raspbian OS.
 
 ## What’s included
 
